@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Contact Us Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background:#f5f7f6;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#2e7d32;
+    color:#fff;
+}
+.header h1{
+    font-weight:600;
+}
+.header nav a{
+    color:#fff;
+    margin-left:20px;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+.header nav a:hover{
+    color:#c8e6c9;
+}
+.contact{
+    padding:60px 20px;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+    margin-top:30px;
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+.left h2{
+    font-size:30px;
+    margin-bottom:10px;
+    color:#2e7d32;
+}
+.left p{
+    margin-bottom:15px;
+    color:#555;
+}
+.info p{
+    margin-bottom:10px;
+    font-size:14px;
+}
+.info i{
+    color:#4caf50;
+    margin-right:10px;
+}
+.social{
+    margin-top:15px;
+}
+.social a{
+    margin-right:10px;
+    color:#fff;
+    background:#4caf50;
+    padding:10px;
+    border-radius:50%;
+    display:inline-block;
+    transition:0.3s;
+}
+.social a:hover{
+    background:#2e7d32;
+}
+.right h3{
+    margin-bottom:20px;
+    color:#2e7d32;
+}
+.form-group{
+    margin-bottom:15px;
+}
+.form-group input,
+.form-group textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    outline:none;
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border-color:#4caf50;
+}
+
+.form-group textarea{
+    height:120px;
+    resize:none;
+}
+button{
+    padding:12px 24px;
+    background-color:#4caf50;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background-color:#2e7d32;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#2e7d32;
+    color:#fff;
+    margin-top:40px;
+}
+
+@media screen and (max-width:768px){
+    .contact-wrapper{
+        grid-template-columns:1fr;
+    }
+    .header{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+}
+</style>
+</head>
+<body>
+       <header class="header">
+       <h1>My Website</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="contact">
+    <div class="container">
+        <div class="contact-wrapper">
+            <div class="left">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear from you. Fill out the form and we'll get back to you soon.</p>
+                <div class="info">
+                    <p><i class="fa fa-map-marker-alt"></i> Chikhli, Gujarat</p>
+                    <p><i class="fa fa-envelope"></i> Contact12@gmail.com</p>
+                    <p><i class="fa fa-phone"></i> +91 9876543210</p>
+                </div>
+
+                <div class="social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="right">
+                <h3>Send us a message</h3>
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>    
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+</section>
+         <footer class="footer">
+         <p>© 2026 My Website | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
